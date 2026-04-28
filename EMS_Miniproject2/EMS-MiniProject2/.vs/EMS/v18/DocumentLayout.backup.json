@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|e:\\ems-miniprojectbatch2newone\\ems-miniproject2\\ems.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|EMS.Tests\\EMS.Tests.csproj|e:\\ems-miniprojectbatch2newone\\ems-miniproject2\\ems.tests\\integration\\employeeintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|EMS.Tests\\EMS.Tests.csproj|solutionrelative:ems.tests\\integration\\employeeintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|e:\\ems-miniprojectbatch2newone\\ems-miniproject2\\ems.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|e:\\ems-miniprojectbatch2newone\\ems-miniproject2\\ems.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|e:\\ems-miniprojectbatch2newone\\ems-miniproject2\\ems.api\\ems.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\ems.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|e:\\ems-miniprojectbatch2newone\\ems-miniproject2\\ems.api\\migrations\\20260415070424_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\migrations\\20260415070424_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeIntegrationTests.cs",
+              "DocumentMoniker": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "RelativeDocumentMoniker": "EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "ToolTip": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "RelativeToolTip": "EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:29:18.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260415070424_InitialCreate.cs",
+              "DocumentMoniker": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\Migrations\\20260415070424_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Migrations\\20260415070424_InitialCreate.cs",
+              "ToolTip": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\Migrations\\20260415070424_InitialCreate.cs",
+              "RelativeToolTip": "EMS.API\\Migrations\\20260415070424_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:04:24.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EMS.API.csproj",
+              "DocumentMoniker": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\EMS.API.csproj",
+              "RelativeDocumentMoniker": "EMS.API\\EMS.API.csproj",
+              "ToolTip": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\EMS.API.csproj",
+              "RelativeToolTip": "EMS.API\\EMS.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T07:02:58.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EMS.API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EMS.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T13:25:30.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EMS.API\\appsettings.json",
+              "ToolTip": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\appsettings.json",
+              "RelativeToolTip": "EMS.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T12:38:40.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\EMS-MiniProjectbatch2newone\\EMS-MiniProject2\\EMS.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EMS.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:38:20.163Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
